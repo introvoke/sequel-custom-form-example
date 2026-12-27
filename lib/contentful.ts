@@ -56,7 +56,7 @@ export async function getLandingPageContent(slug: string = 'default'): Promise<L
   return {
     title: 'Sequel with Custom Form Integration',
     description: 'Experience seamless event registration with a custom form',
-    sequelEventId: 'f39bd025-3a7c-475c-8019-f8bb48b3d5ee', // Replace with your event ID
+    sequelEventId: 'your-event-id-here', // Replace with your event ID
   };
 }
 
